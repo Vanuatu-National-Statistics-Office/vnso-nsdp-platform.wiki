@@ -2,3 +2,11 @@
 
 * Adding an NSDP indicator page
 * Adding a standalone indicator page
+* Adding data for an indicator
+* Adding metadata for an indicator
+* Removing an indicator
+* Controlling the order of disaggregations
+* Removing a metadata field
+* Adding a new metadata field
+* Adding progress information for an indicator
+* Removing progress information for an indicator
