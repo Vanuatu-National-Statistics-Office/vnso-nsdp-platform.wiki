@@ -4,7 +4,7 @@
 * [Adding a standalone indicator page](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-a-standalone-indicator-page)
 * [Adding data for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-data-for-an-indicator)
 * [Adding metadata for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-metadata-for-an-indicator)
-* Removing an indicator
+* [Removing an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Removing-an-indicator)
 * Controlling the order of disaggregations
 * Removing a metadata field
 * Adding a new metadata field
