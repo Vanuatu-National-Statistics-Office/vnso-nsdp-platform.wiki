@@ -6,7 +6,7 @@
 * [Adding metadata for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-metadata-for-an-indicator)
 * [Removing an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Removing-an-indicator)
 * [Controlling the order of disaggregations](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Controlling-the-order-of-disaggregations)
-* Removing a metadata field
-* Adding a new metadata field
-* Adding progress information for an indicator
-* Removing progress information for an indicator
+* [Removing a metadata field](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Removing-a-metadata-field)
+* [Adding a new metadata field](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-a-new-metadata-field)
+* [Adding progress information for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-indicator-progress)
+* [Removing progress information for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Removing-a-indicator-progress)
