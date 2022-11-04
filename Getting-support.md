@@ -1,0 +1,1 @@
+Since this platform is using the open-source library Open SDG, the best way to get support is through the Open SDG community. Here is more information on how to get support: https://open-sdg.readthedocs.io/en/latest/support/
