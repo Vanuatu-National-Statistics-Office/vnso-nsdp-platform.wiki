@@ -10,3 +10,4 @@
 * [Adding a new metadata field](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-a-new-metadata-field)
 * [Adding progress information for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-indicator-progress)
 * [Removing progress information for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Removing-a-indicator-progress)
+* [Adding map pins for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-map-pins-for-an-indicator)
