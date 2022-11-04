@@ -1,5 +1,6 @@
 # Manual
 
+* [Getting support](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Getting-support)
 * [Adding an NSDP indicator page](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-an-NSDP-indicator-page)
 * [Adding a standalone indicator page](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-a-standalone-indicator-page)
 * [Adding data for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-data-for-an-indicator)
