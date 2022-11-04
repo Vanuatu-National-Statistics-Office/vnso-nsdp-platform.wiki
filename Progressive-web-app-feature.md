@@ -36,3 +36,13 @@ Some notes about the options above:
 ## Open SDG support
 
 At the time of this writing, this functionality is not in Open SDG yet. However with feedback from this implementation we may be able to get it added. In the meantime we are using a fork of Open SDG in order to achieve this.
+
+## App stores
+
+It is theoretically possible to get PWAs added to app stores, however this is dependent on approval from those app stores. Some of the app stores are more strict than others about which apps they approve. At the time of this writing, the Apple app store is known to be reluctant to approve PWAs, while the Google Play store and the Microsoft Store are more lenient.
+
+I would recommend not applying to any app stores until the platform is fully operational and populated with data. When ready, here is documentation of the next steps:
+
+* Play Store: https://docs.pwabuilder.com/#/builder/android
+* Microsoft Store: https://docs.pwabuilder.com/#/builder/windows
+* App Store: https://docs.pwabuilder.com/#/builder/app-store
