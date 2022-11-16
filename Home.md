@@ -14,3 +14,4 @@
 * [Adding map pins for an indicator](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Adding-map-pins-for-an-indicator)
 * [Offline usage and app installation](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Progressive-web-app-feature)
 * [Production deployments](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Production-deployments)
+* [Google Analytics](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/wiki/Google-Analytics)
