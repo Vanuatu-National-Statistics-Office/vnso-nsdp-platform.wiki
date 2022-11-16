@@ -1,0 +1,1 @@
+Getting started: https://support.google.com/analytics/answer/9304153?hl=en
