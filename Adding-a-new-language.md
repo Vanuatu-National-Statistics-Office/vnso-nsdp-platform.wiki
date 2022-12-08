@@ -30,3 +30,7 @@ This is typically done by creating a subfolder for each languages. For example, 
 ## 4. Creating new versions of all of the files in the [translations/en](https://github.com/Vanuatu-National-Statistics-Office/vnso-nsdp-platform/tree/develop/translations/en) folder
 
 Similar to step 3 above, this is done by creating a subfolder containing a duplicate of each file in `www/translations/et`.
+
+## 5. Ensure all data columns have translation files
+
+TBD
